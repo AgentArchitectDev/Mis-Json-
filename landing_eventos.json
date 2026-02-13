@@ -1,0 +1,66 @@
+{
+    "nombre": "Landing Eventos",
+    "categoria": "Eventos",
+    "empresa_default": "Eventos Córdoba",
+    "slogan_default": "Tu evento inolvidable",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#000000",
+    "color_acento": "#e91e63",
+    "fuente": "Playfair Display",
+    "secciones": [
+        "Hero",
+        "Salones",
+        "Servicios",
+        "Galería",
+        "Contacto"
+    ],
+    "salones": [
+        "Salón Principal 500 personas",
+        "Salón VIP 150 personas",
+        "Jardín exterior"
+    ],
+    "presupuesto": {
+        "landing": {
+            "precio": 3500,
+            "descripcion": "Landing eventos"
+        },
+        "premium": {
+            "precio": 6800,
+            "descripcion": "Landing + reservas online"
+        },
+        "full": {
+            "precio": 12500,
+            "descripcion": "Todo + calendario + pagos + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Salón disponible para tu boda!",
+        "Eventos corporativos premium",
+        "Capacidad hasta 500 personas"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Eventos, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

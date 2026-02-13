@@ -1,0 +1,67 @@
+{
+    "nombre": "Bar Cervecería",
+    "categoria": "Restaurantes",
+    "empresa_default": "Cerveza Artesanal Córdoba",
+    "slogan_default": "Donde la cerveza es arte",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#1b1b1b",
+    "color_acento": "#ffb300",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Cervezas Artesanales",
+        "Pintas",
+        "Eventos",
+        "Reservas",
+        "Contacto"
+    ],
+    "cervezas": [
+        "IPA Córdoba - Amargor intenso",
+        "Golden Ale - Suave y refrescante",
+        "Stout Negra - Notas de chocolate"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 3200,
+            "descripcion": "Web menú + reservas"
+        },
+        "premium": {
+            "precio": 5800,
+            "descripcion": "Web + eventos + promociones happy hour"
+        },
+        "full": {
+            "precio": 9800,
+            "descripcion": "Todo + reserva mesas + app + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Happy hour todos los días 18-21hs!",
+        "Nueva cerveza IPA edición limitada",
+        "Vivo: banda en vivo este viernes"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Bar Cervecería, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Reformas",
+    "categoria": "Construcción",
+    "empresa_default": "Reformas Córdoba",
+    "slogan_default": "Tu casa como nueva",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#f5f5f5",
+    "color_acento": "#ff9800",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Servicios",
+        "Antes/Después",
+        "Presupuestos",
+        "Contacto"
+    ],
+    "servicios": [
+        "Reformas completas",
+        "Cocinas y baños",
+        "Pintura y pisos",
+        "Ampliaciones"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 2800,
+            "descripcion": "Web + presupuestos"
+        },
+        "premium": {
+            "precio": 5200,
+            "descripcion": "Web + galería antes/después"
+        },
+        "full": {
+            "precio": 9500,
+            "descripcion": "Todo + seguimiento obra + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Reforma completa en 45 días!",
+        "Antes y después cocina moderna",
+        "Presupuesto gratis por WhatsApp"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Reformas, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

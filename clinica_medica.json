@@ -1,0 +1,30 @@
+{
+    "nombre": "Clínica Médica",
+    "empresa": "Salud Córdoba",
+    "slogan": "Tu salud primero",
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Clínica Médica, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

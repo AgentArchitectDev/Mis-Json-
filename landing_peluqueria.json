@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Peluquería",
+    "categoria": "Belleza",
+    "empresa_default": "Estilo Perfecto",
+    "slogan_default": "Tu estilo, nuestra pasión",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#ffffff",
+    "color_acento": "#e91e63",
+    "fuente": "Montserrat",
+    "secciones": [
+        "Hero",
+        "Servicios",
+        "Galería",
+        "Turnos",
+        "Contacto"
+    ],
+    "servicios": [
+        "Corte y color",
+        "Tratamientos capilares",
+        "Maquillaje",
+        "Manicura"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 2800,
+            "descripcion": "Web + turnos"
+        },
+        "premium": {
+            "precio": 5200,
+            "descripcion": "Web + galería + promociones"
+        },
+        "full": {
+            "precio": 9500,
+            "descripcion": "Todo + reservas + recordatorios"
+        }
+    },
+    "posts_redes": [
+        "¡Nuevo color de temporada!",
+        "Turnos disponibles esta semana",
+        "Antes y después increíbles"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Peluquería, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

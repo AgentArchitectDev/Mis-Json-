@@ -1,0 +1,76 @@
+{
+    "nombre": "Hospital Privado",
+    "categoria": "Salud",
+    "empresa_default": "Hospital Privado Córdoba",
+    "slogan_default": "Excelencia Médica y Cuidado Integral",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#ffffff",
+    "color_acento": "#003366",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Especialidades",
+        "Tecnología",
+        "Equipo Médico",
+        "Turnos",
+        "Internacionales",
+        "Contacto"
+    ],
+    "especialidades": [
+        "Cardiología Intervencionista",
+        "Oncología",
+        "Neurocirugía",
+        "Trasplantes",
+        "Medicina Reproductiva"
+    ],
+    "presupuesto": {
+        "institucional": {
+            "precio": 4500,
+            "descripcion": "Web institucional + turnos básicos"
+        },
+        "avanzado": {
+            "precio": 8500,
+            "descripcion": "Turnos + historial paciente + telemedicina"
+        },
+        "full": {
+            "precio": 18000,
+            "descripcion": "Sistema hospitalario completo + HIS + app + Firebase"
+        }
+    },
+    "posts_redes": [
+        "Nuevo equipo de resonancia magnética 3T",
+        "Programa de pacientes internacionales con traslado incluido",
+        "Equipo médico reconocido a nivel nacional"
+    ],
+    "servicios": [
+        "Consulta Especializada",
+        "Diagnóstico Avanzado",
+        "Atención 24 Horas",
+        "Laboratorio Propio"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Hospital Privado, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

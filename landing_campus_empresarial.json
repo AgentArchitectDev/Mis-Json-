@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Campus Empresarial",
+    "categoria": "Inmobiliaria",
+    "empresa_default": "Campus Empresarial Córdoba",
+    "slogan_default": "El lugar donde tu empresa crece",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#ffffff",
+    "color_acento": "#1976d2",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Oficinas",
+        "Amenities",
+        "Ubicación",
+        "Contacto"
+    ],
+    "amenities": [
+        "Seguridad 24h",
+        "Estacionamiento",
+        "Cafetería",
+        "Salas de reunión"
+    ],
+    "presupuesto": {
+        "landing": {
+            "precio": 3800,
+            "descripcion": "Landing campus"
+        },
+        "premium": {
+            "precio": 7200,
+            "descripcion": "Landing + tour virtual"
+        },
+        "full": {
+            "precio": 13500,
+            "descripcion": "Todo + reserva oficinas + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Oficinas AAA disponibles!",
+        "Campus empresarial moderno",
+        "Ubicación estratégica en Córdoba"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Campus Empresarial, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

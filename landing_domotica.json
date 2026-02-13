@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Domótica",
+    "categoria": "Tecnología",
+    "empresa_default": "Hogar Inteligente Córdoba",
+    "slogan_default": "Tu casa más inteligente",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#000000",
+    "color_acento": "#00e5ff",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Soluciones",
+        "Dispositivos",
+        "Instalación",
+        "Contacto"
+    ],
+    "soluciones": [
+        "Iluminación",
+        "Clima",
+        "Seguridad",
+        "Audio"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 3800,
+            "descripcion": "Web + presupuestos"
+        },
+        "premium": {
+            "precio": 7200,
+            "descripcion": "Web + demo virtual"
+        },
+        "full": {
+            "precio": 13500,
+            "descripcion": "Todo + instalación + app + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Controlá tu casa desde el celular!",
+        "Iluminación LED inteligente",
+        "Seguridad 24h con cámaras"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Domótica, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

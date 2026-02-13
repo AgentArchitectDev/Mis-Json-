@@ -1,0 +1,67 @@
+{
+    "nombre": "Taller Mecánico",
+    "categoria": "Automotriz",
+    "empresa_default": "Taller Córdoba Auto",
+    "slogan_default": "Tu auto en las mejores manos",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#121212",
+    "color_acento": "#ff1744",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Servicios",
+        "Turnos",
+        "Promociones",
+        "Contacto"
+    ],
+    "servicios": [
+        "Mecánica general",
+        "Alineación y balanceo",
+        "Frenos y suspensión",
+        "Diagnóstico electrónico"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 2800,
+            "descripcion": "Web + turnos"
+        },
+        "premium": {
+            "precio": 5200,
+            "descripcion": "Web + diagnóstico online"
+        },
+        "full": {
+            "precio": 9500,
+            "descripcion": "Todo + app + recordatorios + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Revisión completa por $5000!",
+        "Turnos disponibles esta semana",
+        "Diagnóstico electrónico gratis con service"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Taller Mecánico, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

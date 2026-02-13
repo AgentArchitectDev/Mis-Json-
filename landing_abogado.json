@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Abogado",
+    "categoria": "Legal",
+    "empresa_default": "Estudio Jurídico Córdoba",
+    "slogan_default": "Defendemos tus derechos",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#ffffff",
+    "color_acento": "#003366",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Áreas",
+        "Equipo",
+        "Consultas",
+        "Contacto"
+    ],
+    "areas": [
+        "Civil",
+        "Laboral",
+        "Penal",
+        "Familia"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 2800,
+            "descripcion": "Web institucional"
+        },
+        "premium": {
+            "precio": 5200,
+            "descripcion": "Web + consultas online"
+        },
+        "full": {
+            "precio": 9500,
+            "descripcion": "Todo + turnos + documentos + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Consulta gratuita inicial!",
+        "Especialistas en derecho laboral",
+        "Defendemos tus derechos"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Abogado, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

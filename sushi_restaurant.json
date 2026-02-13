@@ -1,0 +1,67 @@
+{
+    "nombre": "Restaurante Sushi",
+    "categoria": "Restaurantes",
+    "empresa_default": "Sushi Master Córdoba",
+    "slogan_default": "El auténtico sabor japonés",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#000000",
+    "color_acento": "#e53935",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Menú Sushi",
+        "Combos",
+        "Delivery",
+        "Reservas",
+        "Contacto"
+    ],
+    "combos": [
+        "Combo 30 piezas - $8500",
+        "Combo Premium 50 piezas - $14000",
+        "Sashimi selección del chef"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 3200,
+            "descripcion": "Web menú + pedidos"
+        },
+        "premium": {
+            "precio": 5800,
+            "descripcion": "Web + pedidos online + promociones"
+        },
+        "full": {
+            "precio": 9800,
+            "descripcion": "Todo + delivery + app + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Nuevo combo premium 50 piezas!",
+        "Sashimi fresco todos los días",
+        "Delivery rápido en toda Córdoba"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Restaurante Sushi, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

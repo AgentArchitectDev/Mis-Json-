@@ -1,0 +1,68 @@
+{
+    "nombre": "ERP a Medida",
+    "categoria": "Tecnología",
+    "empresa_default": "ERP Córdoba",
+    "slogan_default": "Todo tu negocio en un solo lugar",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#000000",
+    "color_acento": "#ff9800",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Módulos",
+        "Beneficios",
+        "Implementación",
+        "Contacto"
+    ],
+    "modulos": [
+        "Stock",
+        "Facturación",
+        "Contabilidad",
+        "RRHH",
+        "Producción"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 6800,
+            "descripcion": "ERP básico"
+        },
+        "premium": {
+            "precio": 12500,
+            "descripcion": "ERP completo"
+        },
+        "full": {
+            "precio": 25000,
+            "descripcion": "Todo + personalización + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡ERP a medida para tu empresa!",
+        "Control total de stock y ventas",
+        "Implementación en 60 días"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En ERP a Medida, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

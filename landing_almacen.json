@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Almacén",
+    "categoria": "Inmobiliaria",
+    "empresa_default": "Almacenes Córdoba",
+    "slogan_default": "Espacio para tu logística",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#121212",
+    "color_acento": "#ff5722",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Características",
+        "Ubicación",
+        "Disponibilidad",
+        "Contacto"
+    ],
+    "caracteristicas": [
+        "1000m2 cubiertos",
+        "Altura 12m",
+        "Dock de carga",
+        "Seguridad 24h"
+    ],
+    "presupuesto": {
+        "landing": {
+            "precio": 3200,
+            "descripcion": "Landing almacén"
+        },
+        "premium": {
+            "precio": 5800,
+            "descripcion": "Landing + mapa interactivo"
+        },
+        "full": {
+            "precio": 9800,
+            "descripcion": "Todo + reserva + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Almacén logístico disponible!",
+        "1000m2 con dock de carga",
+        "Ubicación estratégica ruta 9"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Almacén, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Veterinaria",
+    "categoria": "Salud Animal",
+    "empresa_default": "Vet Córdoba 24h",
+    "slogan_default": "Excelencia Médica y Cuidado Integral",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#e8f5e8",
+    "color_acento": "#4caf50",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Servicios",
+        "Turnos",
+        "Tienda",
+        "Contacto"
+    ],
+    "servicios": [
+        "Consulta Especializada",
+        "Diagnóstico Avanzado",
+        "Atención 24 Horas",
+        "Laboratorio Propio"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 3200,
+            "descripcion": "Web + turnos"
+        },
+        "premium": {
+            "precio": 5800,
+            "descripcion": "Web + tienda online"
+        },
+        "full": {
+            "precio": 9800,
+            "descripcion": "Todo + guardia + app"
+        }
+    },
+    "posts_redes": [
+        "¡Guardia 24 horas disponible!",
+        "Campaña vacunación antigripal",
+        "Tu mascota es familia"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Veterinaria, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

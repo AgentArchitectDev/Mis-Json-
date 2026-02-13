@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Servidores",
+    "categoria": "Tecnología",
+    "empresa_default": "Hosting Córdoba",
+    "slogan_default": "Tu servidor siempre online",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#121212",
+    "color_acento": "#4caf50",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Planes",
+        "Características",
+        "Soporte",
+        "Contacto"
+    ],
+    "planes": [
+        "VPS Básico",
+        "Dedicado",
+        "Cloud",
+        "Backup"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 3500,
+            "descripcion": "Web + planes"
+        },
+        "premium": {
+            "precio": 6800,
+            "descripcion": "Web + calculadora recursos"
+        },
+        "full": {
+            "precio": 12500,
+            "descripcion": "Todo + panel cliente + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Servidor dedicado 99.9% uptime!",
+        "Migración gratis a nuestro hosting",
+        "Backup diario automático"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Servidores, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

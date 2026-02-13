@@ -1,0 +1,76 @@
+{
+    "nombre": "Centro de Estética",
+    "categoria": "Salud",
+    "empresa_default": "Belleza Integral Córdoba",
+    "slogan_default": "Excelencia Médica y Cuidado Integral",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#fff0f5",
+    "color_acento": "#d81b60",
+    "fuente": "Playfair Display",
+    "secciones": [
+        "Hero",
+        "Tratamientos",
+        "Antes/Después",
+        "Equipo",
+        "Turnos",
+        "Promociones",
+        "Contacto"
+    ],
+    "tratamientos": [
+        "Botox y Fillers",
+        "Láser Rejuvenecimiento",
+        "Depilación Definitiva",
+        "Tratamientos Corporales",
+        "Medicina Estética Avanzada"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 3200,
+            "descripcion": "Web + turnos"
+        },
+        "premium": {
+            "precio": 5800,
+            "descripcion": "Web + galería antes/después + promociones"
+        },
+        "full": {
+            "precio": 9800,
+            "descripcion": "Todo + reserva online + recordatorios + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Antes y después que cambian vidas!",
+        "Promoción Botox: 30% off este mes",
+        "Turnos disponibles para láser rejuvenecimiento"
+    ],
+    "servicios": [
+        "Consulta Especializada",
+        "Diagnóstico Avanzado",
+        "Atención 24 Horas",
+        "Laboratorio Propio"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Centro de Estética, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

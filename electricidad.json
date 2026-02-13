@@ -1,0 +1,67 @@
+{
+    "nombre": "Electricidad Industrial",
+    "categoria": "Construcción",
+    "empresa_default": "Electricidad Córdoba",
+    "slogan_default": "Energía segura y eficiente",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#000000",
+    "color_acento": "#ffeb3b",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Servicios",
+        "Instalaciones",
+        "Mantenimiento",
+        "Contacto"
+    ],
+    "servicios": [
+        "Instalaciones eléctricas",
+        "Tableros industriales",
+        "Automatización",
+        "Mantenimiento preventivo"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 3200,
+            "descripcion": "Web + presupuestos"
+        },
+        "premium": {
+            "precio": 5800,
+            "descripcion": "Web + diagnóstico online"
+        },
+        "full": {
+            "precio": 9800,
+            "descripcion": "Todo + monitoreo + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Instalación eléctrica certificada!",
+        "Mantenimiento preventivo mensual",
+        "Seguridad eléctrica garantizada"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Electricidad Industrial, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Limpieza",
+    "categoria": "Servicios",
+    "empresa_default": "Limpieza Córdoba Pro",
+    "slogan_default": "Espacios impecables",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#ffffff",
+    "color_acento": "#2196f3",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Servicios",
+        "Presupuestos",
+        "Clientes",
+        "Contacto"
+    ],
+    "servicios": [
+        "Oficinas",
+        "Post-obra",
+        "Hogares",
+        "Industrial"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 2800,
+            "descripcion": "Web + presupuestos"
+        },
+        "premium": {
+            "precio": 5200,
+            "descripcion": "Web + turnos recurrentes"
+        },
+        "full": {
+            "precio": 9500,
+            "descripcion": "Todo + seguimiento + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Limpieza post-obra 20% off!",
+        "Oficinas impecables semanal",
+        "Presupuesto gratis"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Limpieza, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

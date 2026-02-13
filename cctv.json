@@ -1,0 +1,67 @@
+{
+    "nombre": "Cámaras Seguridad CCTV",
+    "categoria": "Seguridad",
+    "empresa_default": "Seguridad CCTV Córdoba",
+    "slogan_default": "Tu seguridad, nuestra prioridad",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#121212",
+    "color_acento": "#f44336",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Sistemas",
+        "Instalación",
+        "Monitoreo",
+        "Contacto"
+    ],
+    "sistemas": [
+        "Cámaras IP 4K",
+        "Grabación cloud",
+        "Acceso móvil",
+        "Alarma integrada"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 3500,
+            "descripcion": "Web + presupuestos"
+        },
+        "premium": {
+            "precio": 6800,
+            "descripcion": "Web + demo cámaras"
+        },
+        "full": {
+            "precio": 12500,
+            "descripcion": "Todo + instalación + monitoreo + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Cámaras 4K con visión nocturna!",
+        "Monitoreo 24h desde tu celular",
+        "Instalación en 48h"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Cámaras Seguridad CCTV, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

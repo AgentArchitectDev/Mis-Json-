@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Contador",
+    "categoria": "Contable",
+    "empresa_default": "Estudio Contable Córdoba",
+    "slogan_default": "Tus números en orden",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#ffffff",
+    "color_acento": "#1976d2",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Servicios",
+        "Clientes",
+        "Consultas",
+        "Contacto"
+    ],
+    "servicios": [
+        "Liquidación sueldos",
+        "Impuestos",
+        "Balance",
+        "Asesoramiento"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 2800,
+            "descripcion": "Web contable"
+        },
+        "premium": {
+            "precio": 5200,
+            "descripcion": "Web + portal cliente"
+        },
+        "full": {
+            "precio": 9500,
+            "descripcion": "Todo + facturación + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Liquidación de sueldos al día!",
+        "Asesoramiento impositivo gratuito",
+        "Tus números siempre en orden"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Contador, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

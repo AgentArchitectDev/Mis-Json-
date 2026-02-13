@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Pintura",
+    "categoria": "Construcción",
+    "empresa_default": "Pintura Pro Córdoba",
+    "slogan_default": "Color y protección profesional",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#121212",
+    "color_acento": "#2196f3",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Servicios",
+        "Portfolio",
+        "Presupuestos",
+        "Contacto"
+    ],
+    "servicios": [
+        "Interior/exterior",
+        "Industrial",
+        "Impermeabilizaciones",
+        "Texturados"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 2800,
+            "descripcion": "Web + presupuestos"
+        },
+        "premium": {
+            "precio": 5200,
+            "descripcion": "Web + muestras colores"
+        },
+        "full": {
+            "precio": 9500,
+            "descripcion": "Todo + seguimiento + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Pintura premium garantía 5 años!",
+        "Transformamos tu fachada",
+        "Presupuesto gratis en 24h"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Pintura, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

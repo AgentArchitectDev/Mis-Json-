@@ -1,0 +1,74 @@
+{
+    "nombre": "Gimnasio Fitness",
+    "categoria": "Salud",
+    "empresa_default": "Power Gym Córdoba",
+    "slogan_default": "Excelencia Médica y Cuidado Integral",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#121212",
+    "color_acento": "#ff1744",
+    "fuente": "Montserrat",
+    "secciones": [
+        "Hero",
+        "Clases",
+        "Planes",
+        "Entrenadores",
+        "Contacto"
+    ],
+    "clases": [
+        "CrossFit",
+        "Funcional",
+        "Spinning",
+        "Yoga",
+        "Boxeo"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 3200,
+            "descripcion": "Web + reservas"
+        },
+        "premium": {
+            "precio": 5800,
+            "descripcion": "Web + control acceso"
+        },
+        "full": {
+            "precio": 9800,
+            "descripcion": "Todo + app + nutrición"
+        }
+    },
+    "posts_redes": [
+        "¡Clases nuevas de CrossFit!",
+        "Plan anual con 40% off",
+        "Resultados reales de nuestros alumnos"
+    ],
+    "servicios": [
+        "Consulta Especializada",
+        "Diagnóstico Avanzado",
+        "Atención 24 Horas",
+        "Laboratorio Propio"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Gimnasio Fitness, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}

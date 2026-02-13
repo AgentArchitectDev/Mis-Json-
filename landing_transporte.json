@@ -1,0 +1,67 @@
+{
+    "nombre": "Landing Transporte",
+    "categoria": "Logística",
+    "empresa_default": "Transporte Córdoba",
+    "slogan_default": "Tu carga en las mejores manos",
+    "telefono_default": "5493510000000",
+    "color_fondo": "#121212",
+    "color_acento": "#ff9800",
+    "fuente": "Roboto",
+    "secciones": [
+        "Hero",
+        "Servicios",
+        "Flota",
+        "Cotización",
+        "Contacto"
+    ],
+    "servicios": [
+        "Carga general",
+        "Refrigerados",
+        "Mudanzas",
+        "Express"
+    ],
+    "presupuesto": {
+        "basico": {
+            "precio": 3200,
+            "descripcion": "Web transporte"
+        },
+        "premium": {
+            "precio": 5800,
+            "descripcion": "Web + cotización online"
+        },
+        "full": {
+            "precio": 9800,
+            "descripcion": "Todo + seguimiento GPS + Firebase"
+        }
+    },
+    "posts_redes": [
+        "¡Envíos a todo el país!",
+        "Flota propia de 20 camiones",
+        "Cotización inmediata por WhatsApp"
+    ],
+    "lema": "Excelencia, Innovación y Prestigio.",
+    "quienes_somos": "En Landing Transporte, redefinimos los estándares del sector con innovación y compromiso.",
+    "acceso_cliente": {
+        "tipo": "Aula Virtual / Panel de Control"
+    },
+    "biblioteca": [
+        {
+            "titulo": "Dossier Corporativo 2026",
+            "link": "#"
+        },
+        {
+            "titulo": "Certificaciones y Normativas",
+            "link": "#"
+        },
+        {
+            "titulo": "Manual de Usuario",
+            "link": "#"
+        }
+    ],
+    "redes": {
+        "ig": "https://instagram.com",
+        "wa": "https://wa.me/54911000000",
+        "x": "https://x.com",
+        "fb": "https://facebook.com"
+    }
+}
